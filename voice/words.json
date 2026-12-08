@@ -1,0 +1,1177 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.09
+ },
+ {
+  "word": "train",
+  "start": 0.13,
+  "end": 0.398
+ },
+ {
+  "word": "stopped",
+  "start": 0.438,
+  "end": 0.796
+ },
+ {
+  "word": "inside",
+  "start": 0.836,
+  "end": 1.149
+ },
+ {
+  "word": "a",
+  "start": 1.189,
+  "end": 1.279
+ },
+ {
+  "word": "tunnel,",
+  "start": 1.319,
+  "end": 1.677
+ },
+ {
+  "word": "and",
+  "start": 1.717,
+  "end": 1.896
+ },
+ {
+  "word": "the",
+  "start": 1.936,
+  "end": 2.115
+ },
+ {
+  "word": "air",
+  "start": 2.155,
+  "end": 2.334
+ },
+ {
+  "word": "itself",
+  "start": 2.374,
+  "end": 2.687
+ },
+ {
+  "word": "quietly",
+  "start": 2.727,
+  "end": 3.085
+ },
+ {
+  "word": "turned",
+  "start": 3.125,
+  "end": 3.438
+ },
+ {
+  "word": "deadly.",
+  "start": 3.478,
+  "end": 3.837
+ },
+ {
+  "word": "In",
+  "start": 3.837,
+  "end": 3.962
+ },
+ {
+  "word": "March",
+  "start": 4.002,
+  "end": 4.253
+ },
+ {
+  "word": "nineteen",
+  "start": 4.293,
+  "end": 4.669
+ },
+ {
+  "word": "forty-four,",
+  "start": 4.709,
+  "end": 5.21
+ },
+ {
+  "word": "wartime",
+  "start": 5.25,
+  "end": 5.584
+ },
+ {
+  "word": "Italy",
+  "start": 5.624,
+  "end": 5.875
+ },
+ {
+  "word": "was",
+  "start": 5.915,
+  "end": 6.082
+ },
+ {
+  "word": "hungry,",
+  "start": 6.122,
+  "end": 6.457
+ },
+ {
+  "word": "short",
+  "start": 6.497,
+  "end": 6.747
+ },
+ {
+  "word": "of",
+  "start": 6.787,
+  "end": 6.913
+ },
+ {
+  "word": "coal,",
+  "start": 6.953,
+  "end": 7.203
+ },
+ {
+  "word": "and",
+  "start": 7.243,
+  "end": 7.41
+ },
+ {
+  "word": "short",
+  "start": 7.45,
+  "end": 7.701
+ },
+ {
+  "word": "of",
+  "start": 7.741,
+  "end": 7.867
+ },
+ {
+  "word": "trains.",
+  "start": 7.907,
+  "end": 8.241
+ },
+ {
+  "word": "Freight",
+  "start": 8.241,
+  "end": 8.549
+ },
+ {
+  "word": "train",
+  "start": 8.589,
+  "end": 8.821
+ },
+ {
+  "word": "eighty",
+  "start": 8.861,
+  "end": 9.131
+ },
+ {
+  "word": "seventeen",
+  "start": 9.171,
+  "end": 9.557
+ },
+ {
+  "word": "left",
+  "start": 9.597,
+  "end": 9.79
+ },
+ {
+  "word": "Naples",
+  "start": 9.83,
+  "end": 10.1
+ },
+ {
+  "word": "for",
+  "start": 10.14,
+  "end": 10.294
+ },
+ {
+  "word": "Potenza",
+  "start": 10.334,
+  "end": 10.643
+ },
+ {
+  "word": "with",
+  "start": 10.683,
+  "end": 10.875
+ },
+ {
+  "word": "forty-seven",
+  "start": 10.915,
+  "end": 11.378
+ },
+ {
+  "word": "wagons,",
+  "start": 11.418,
+  "end": 11.727
+ },
+ {
+  "word": "weighing",
+  "start": 11.767,
+  "end": 12.114
+ },
+ {
+  "word": "five",
+  "start": 12.154,
+  "end": 12.347
+ },
+ {
+  "word": "hundred",
+  "start": 12.387,
+  "end": 12.696
+ },
+ {
+  "word": "and",
+  "start": 12.736,
+  "end": 12.89
+ },
+ {
+  "word": "twenty",
+  "start": 12.93,
+  "end": 13.2
+ },
+ {
+  "word": "tonnes.",
+  "start": 13.24,
+  "end": 13.549
+ },
+ {
+  "word": "About",
+  "start": 13.549,
+  "end": 13.761
+ },
+ {
+  "word": "six",
+  "start": 13.801,
+  "end": 13.943
+ },
+ {
+  "word": "hundred",
+  "start": 13.983,
+  "end": 14.266
+ },
+ {
+  "word": "people",
+  "start": 14.306,
+  "end": 14.554
+ },
+ {
+  "word": "rode",
+  "start": 14.594,
+  "end": 14.771
+ },
+ {
+  "word": "unpaid",
+  "start": 14.811,
+  "end": 15.059
+ },
+ {
+  "word": "among",
+  "start": 15.099,
+  "end": 15.312
+ },
+ {
+  "word": "the",
+  "start": 15.352,
+  "end": 15.494
+ },
+ {
+  "word": "goods,",
+  "start": 15.534,
+  "end": 15.782
+ },
+ {
+  "word": "hoping",
+  "start": 15.822,
+  "end": 16.07
+ },
+ {
+  "word": "to",
+  "start": 16.11,
+  "end": 16.216
+ },
+ {
+  "word": "trade",
+  "start": 16.256,
+  "end": 16.468
+ },
+ {
+  "word": "food",
+  "start": 16.508,
+  "end": 16.686
+ },
+ {
+  "word": "for",
+  "start": 16.726,
+  "end": 16.867
+ },
+ {
+  "word": "their",
+  "start": 16.907,
+  "end": 17.12
+ },
+ {
+  "word": "families.",
+  "start": 17.16,
+  "end": 17.514
+ },
+ {
+  "word": "At",
+  "start": 17.514,
+  "end": 17.632
+ },
+ {
+  "word": "Battipaglia,",
+  "start": 17.672,
+  "end": 18.181
+ },
+ {
+  "word": "two",
+  "start": 18.221,
+  "end": 18.378
+ },
+ {
+  "word": "steam",
+  "start": 18.418,
+  "end": 18.653
+ },
+ {
+  "word": "engines",
+  "start": 18.693,
+  "end": 19.006
+ },
+ {
+  "word": "took",
+  "start": 19.046,
+  "end": 19.242
+ },
+ {
+  "word": "over",
+  "start": 19.282,
+  "end": 19.478
+ },
+ {
+  "word": "for",
+  "start": 19.518,
+  "end": 19.675
+ },
+ {
+  "word": "the",
+  "start": 19.715,
+  "end": 19.871
+ },
+ {
+  "word": "steep",
+  "start": 19.911,
+  "end": 20.146
+ },
+ {
+  "word": "climb",
+  "start": 20.186,
+  "end": 20.421
+ },
+ {
+  "word": "into",
+  "start": 20.461,
+  "end": 20.657
+ },
+ {
+  "word": "the",
+  "start": 20.697,
+  "end": 20.854
+ },
+ {
+  "word": "mountains.",
+  "start": 20.894,
+  "end": 21.325
+ },
+ {
+  "word": "Their",
+  "start": 21.325,
+  "end": 21.561
+ },
+ {
+  "word": "poor",
+  "start": 21.601,
+  "end": 21.798
+ },
+ {
+  "word": "wartime",
+  "start": 21.838,
+  "end": 22.152
+ },
+ {
+  "word": "coal",
+  "start": 22.192,
+  "end": 22.389
+ },
+ {
+  "word": "gave",
+  "start": 22.429,
+  "end": 22.626
+ },
+ {
+  "word": "weak",
+  "start": 22.666,
+  "end": 22.862
+ },
+ {
+  "word": "power,",
+  "start": 22.902,
+  "end": 23.178
+ },
+ {
+  "word": "and",
+  "start": 23.218,
+  "end": 23.375
+ },
+ {
+  "word": "far",
+  "start": 23.415,
+  "end": 23.572
+ },
+ {
+  "word": "too",
+  "start": 23.612,
+  "end": 23.77
+ },
+ {
+  "word": "much",
+  "start": 23.81,
+  "end": 24.006
+ },
+ {
+  "word": "carbon",
+  "start": 24.046,
+  "end": 24.322
+ },
+ {
+  "word": "monoxide,",
+  "start": 24.362,
+  "end": 24.755
+ },
+ {
+  "word": "a",
+  "start": 24.795,
+  "end": 24.874
+ },
+ {
+  "word": "gas",
+  "start": 24.914,
+  "end": 25.071
+ },
+ {
+  "word": "with",
+  "start": 25.111,
+  "end": 25.308
+ },
+ {
+  "word": "no",
+  "start": 25.348,
+  "end": 25.466
+ },
+ {
+  "word": "smell.",
+  "start": 25.506,
+  "end": 25.781
+ },
+ {
+  "word": "After",
+  "start": 25.781,
+  "end": 26.012
+ },
+ {
+  "word": "midnight",
+  "start": 26.052,
+  "end": 26.399
+ },
+ {
+  "word": "at",
+  "start": 26.439,
+  "end": 26.555
+ },
+ {
+  "word": "Balvano,",
+  "start": 26.595,
+  "end": 26.942
+ },
+ {
+  "word": "the",
+  "start": 26.982,
+  "end": 27.137
+ },
+ {
+  "word": "overloaded",
+  "start": 27.177,
+  "end": 27.601
+ },
+ {
+  "word": "train",
+  "start": 27.641,
+  "end": 27.872
+ },
+ {
+  "word": "crawled",
+  "start": 27.912,
+  "end": 28.221
+ },
+ {
+  "word": "toward",
+  "start": 28.261,
+  "end": 28.531
+ },
+ {
+  "word": "the",
+  "start": 28.571,
+  "end": 28.725
+ },
+ {
+  "word": "Armi",
+  "start": 28.765,
+  "end": 28.958
+ },
+ {
+  "word": "tunnel,",
+  "start": 28.998,
+  "end": 29.307
+ },
+ {
+  "word": "nearly",
+  "start": 29.347,
+  "end": 29.617
+ },
+ {
+  "word": "two",
+  "start": 29.657,
+  "end": 29.811
+ },
+ {
+  "word": "kilometres",
+  "start": 29.851,
+  "end": 30.275
+ },
+ {
+  "word": "long.",
+  "start": 30.315,
+  "end": 30.547
+ },
+ {
+  "word": "Inside,",
+  "start": 30.547,
+  "end": 30.872
+ },
+ {
+  "word": "wet",
+  "start": 30.912,
+  "end": 31.075
+ },
+ {
+  "word": "rails",
+  "start": 31.115,
+  "end": 31.359
+ },
+ {
+  "word": "made",
+  "start": 31.399,
+  "end": 31.602
+ },
+ {
+  "word": "its",
+  "start": 31.642,
+  "end": 31.805
+ },
+ {
+  "word": "wheels",
+  "start": 31.845,
+  "end": 32.129
+ },
+ {
+  "word": "slip,",
+  "start": 32.169,
+  "end": 32.413
+ },
+ {
+  "word": "even",
+  "start": 32.453,
+  "end": 32.657
+ },
+ {
+  "word": "with",
+  "start": 32.697,
+  "end": 32.9
+ },
+ {
+  "word": "sand,",
+  "start": 32.94,
+  "end": 33.184
+ },
+ {
+  "word": "until",
+  "start": 33.224,
+  "end": 33.468
+ },
+ {
+  "word": "it",
+  "start": 33.508,
+  "end": 33.63
+ },
+ {
+  "word": "stopped",
+  "start": 33.67,
+  "end": 33.995
+ },
+ {
+  "word": "underground.",
+  "start": 34.035,
+  "end": 34.564
+ },
+ {
+  "word": "Smoke",
+  "start": 34.564,
+  "end": 34.793
+ },
+ {
+  "word": "from",
+  "start": 34.833,
+  "end": 35.025
+ },
+ {
+  "word": "an",
+  "start": 35.065,
+  "end": 35.18
+ },
+ {
+  "word": "earlier",
+  "start": 35.22,
+  "end": 35.526
+ },
+ {
+  "word": "train",
+  "start": 35.566,
+  "end": 35.795
+ },
+ {
+  "word": "still",
+  "start": 35.835,
+  "end": 36.065
+ },
+ {
+  "word": "filled",
+  "start": 36.105,
+  "end": 36.373
+ },
+ {
+  "word": "the",
+  "start": 36.413,
+  "end": 36.566
+ },
+ {
+  "word": "tunnel,",
+  "start": 36.606,
+  "end": 36.912
+ },
+ {
+  "word": "and",
+  "start": 36.952,
+  "end": 37.105
+ },
+ {
+  "word": "restarting",
+  "start": 37.145,
+  "end": 37.566
+ },
+ {
+  "word": "only",
+  "start": 37.606,
+  "end": 37.798
+ },
+ {
+  "word": "made",
+  "start": 37.838,
+  "end": 38.029
+ },
+ {
+  "word": "more",
+  "start": 38.069,
+  "end": 38.261
+ },
+ {
+  "word": "poison.",
+  "start": 38.301,
+  "end": 38.607
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.607,
+  "end": 38.979
+ },
+ {
+  "word": "the",
+  "start": 39.019,
+  "end": 39.185
+ },
+ {
+  "word": "last",
+  "start": 39.225,
+  "end": 39.432
+ },
+ {
+  "word": "wagons",
+  "start": 39.472,
+  "end": 39.762
+ },
+ {
+  "word": "stayed",
+  "start": 39.802,
+  "end": 40.092
+ },
+ {
+  "word": "in",
+  "start": 40.132,
+  "end": 40.256
+ },
+ {
+  "word": "fresh",
+  "start": 40.296,
+  "end": 40.544
+ },
+ {
+  "word": "air.",
+  "start": 40.584,
+  "end": 40.791
+ },
+ {
+  "word": "Unluckily,",
+  "start": 40.791,
+  "end": 41.269
+ },
+ {
+  "word": "the",
+  "start": 41.309,
+  "end": 41.483
+ },
+ {
+  "word": "rest",
+  "start": 41.523,
+  "end": 41.74
+ },
+ {
+  "word": "could",
+  "start": 41.78,
+  "end": 42.041
+ },
+ {
+  "word": "not",
+  "start": 42.081,
+  "end": 42.255
+ },
+ {
+  "word": "escape",
+  "start": 42.295,
+  "end": 42.599
+ },
+ {
+  "word": "the",
+  "start": 42.639,
+  "end": 42.812
+ },
+ {
+  "word": "invisible",
+  "start": 42.852,
+  "end": 43.287
+ },
+ {
+  "word": "gas.",
+  "start": 43.327,
+  "end": 43.544
+ },
+ {
+  "word": "It",
+  "start": 43.544,
+  "end": 43.66
+ },
+ {
+  "word": "was",
+  "start": 43.7,
+  "end": 43.855
+ },
+ {
+  "word": "like",
+  "start": 43.895,
+  "end": 44.088
+ },
+ {
+  "word": "a",
+  "start": 44.128,
+  "end": 44.205
+ },
+ {
+  "word": "car",
+  "start": 44.245,
+  "end": 44.4
+ },
+ {
+  "word": "idling",
+  "start": 44.44,
+  "end": 44.711
+ },
+ {
+  "word": "in",
+  "start": 44.751,
+  "end": 44.867
+ },
+ {
+  "word": "a",
+  "start": 44.907,
+  "end": 44.984
+ },
+ {
+  "word": "closed",
+  "start": 45.024,
+  "end": 45.295
+ },
+ {
+  "word": "garage,",
+  "start": 45.335,
+  "end": 45.645
+ },
+ {
+  "word": "except",
+  "start": 45.685,
+  "end": 45.955
+ },
+ {
+  "word": "the",
+  "start": 45.995,
+  "end": 46.15
+ },
+ {
+  "word": "garage",
+  "start": 46.19,
+  "end": 46.461
+ },
+ {
+  "word": "was",
+  "start": 46.501,
+  "end": 46.656
+ },
+ {
+  "word": "a",
+  "start": 46.696,
+  "end": 46.773
+ },
+ {
+  "word": "mountain.",
+  "start": 46.813,
+  "end": 47.2
+ },
+ {
+  "word": "One",
+  "start": 47.2,
+  "end": 47.344
+ },
+ {
+  "word": "driver",
+  "start": 47.384,
+  "end": 47.636
+ },
+ {
+  "word": "tried",
+  "start": 47.676,
+  "end": 47.893
+ },
+ {
+  "word": "to",
+  "start": 47.933,
+  "end": 48.041
+ },
+ {
+  "word": "reverse",
+  "start": 48.081,
+  "end": 48.369
+ },
+ {
+  "word": "out,",
+  "start": 48.409,
+  "end": 48.59
+ },
+ {
+  "word": "but",
+  "start": 48.63,
+  "end": 48.774
+ },
+ {
+  "word": "fumes",
+  "start": 48.814,
+  "end": 49.03
+ },
+ {
+  "word": "overcame",
+  "start": 49.07,
+  "end": 49.395
+ },
+ {
+  "word": "the",
+  "start": 49.435,
+  "end": 49.579
+ },
+ {
+  "word": "crews",
+  "start": 49.619,
+  "end": 49.835
+ },
+ {
+  "word": "before",
+  "start": 49.875,
+  "end": 50.128
+ },
+ {
+  "word": "help",
+  "start": 50.168,
+  "end": 50.348
+ },
+ {
+  "word": "could",
+  "start": 50.388,
+  "end": 50.605
+ },
+ {
+  "word": "arrive.",
+  "start": 50.645,
+  "end": 50.933
+ },
+ {
+  "word": "Officially,",
+  "start": 50.933,
+  "end": 51.406
+ },
+ {
+  "word": "five",
+  "start": 51.446,
+  "end": 51.643
+ },
+ {
+  "word": "hundred",
+  "start": 51.683,
+  "end": 51.999
+ },
+ {
+  "word": "and",
+  "start": 52.039,
+  "end": 52.197
+ },
+ {
+  "word": "seventeen",
+  "start": 52.237,
+  "end": 52.631
+ },
+ {
+  "word": "people",
+  "start": 52.671,
+  "end": 52.947
+ },
+ {
+  "word": "died,",
+  "start": 52.987,
+  "end": 53.224
+ },
+ {
+  "word": "Italy's",
+  "start": 53.264,
+  "end": 53.579
+ },
+ {
+  "word": "deadliest",
+  "start": 53.619,
+  "end": 54.013
+ },
+ {
+  "word": "railway",
+  "start": 54.053,
+  "end": 54.369
+ },
+ {
+  "word": "disaster,",
+  "start": 54.409,
+  "end": 54.803
+ },
+ {
+  "word": "while",
+  "start": 54.843,
+  "end": 55.08
+ },
+ {
+  "word": "about",
+  "start": 55.12,
+  "end": 55.356
+ },
+ {
+  "word": "ninety",
+  "start": 55.396,
+  "end": 55.672
+ },
+ {
+  "word": "were",
+  "start": 55.712,
+  "end": 55.91
+ },
+ {
+  "word": "poisoned.",
+  "start": 55.95,
+  "end": 56.344
+ },
+ {
+  "word": "Afterwards,",
+  "start": 56.344,
+  "end": 56.737
+ },
+ {
+  "word": "trains",
+  "start": 56.777,
+  "end": 57.007
+ },
+ {
+  "word": "were",
+  "start": 57.047,
+  "end": 57.211
+ },
+ {
+  "word": "limited",
+  "start": 57.251,
+  "end": 57.513
+ },
+ {
+  "word": "to",
+  "start": 57.553,
+  "end": 57.652
+ },
+ {
+  "word": "three",
+  "start": 57.692,
+  "end": 57.888
+ },
+ {
+  "word": "hundred",
+  "start": 57.928,
+  "end": 58.191
+ },
+ {
+  "word": "and",
+  "start": 58.231,
+  "end": 58.362
+ },
+ {
+  "word": "fifty",
+  "start": 58.402,
+  "end": 58.599
+ },
+ {
+  "word": "tonnes,",
+  "start": 58.639,
+  "end": 58.901
+ },
+ {
+  "word": "and",
+  "start": 58.941,
+  "end": 59.072
+ },
+ {
+  "word": "a",
+  "start": 59.112,
+  "end": 59.178
+ },
+ {
+  "word": "guard",
+  "start": 59.218,
+  "end": 59.414
+ },
+ {
+  "word": "checked",
+  "start": 59.454,
+  "end": 59.717
+ },
+ {
+  "word": "the",
+  "start": 59.757,
+  "end": 59.888
+ },
+ {
+  "word": "tunnel",
+  "start": 59.928,
+  "end": 60.157
+ },
+ {
+  "word": "air.",
+  "start": 60.197,
+  "end": 60.361
+ },
+ {
+  "word": "Today",
+  "start": 60.361,
+  "end": 60.568
+ },
+ {
+  "word": "electric",
+  "start": 60.608,
+  "end": 60.919
+ },
+ {
+  "word": "trains",
+  "start": 60.959,
+  "end": 61.2
+ },
+ {
+  "word": "pass",
+  "start": 61.24,
+  "end": 61.413
+ },
+ {
+  "word": "through,",
+  "start": 61.453,
+  "end": 61.764
+ },
+ {
+  "word": "while",
+  "start": 61.804,
+  "end": 62.011
+ },
+ {
+  "word": "Balvano",
+  "start": 62.051,
+  "end": 62.327
+ },
+ {
+  "word": "remembers",
+  "start": 62.367,
+  "end": 62.712
+ },
+ {
+  "word": "people",
+  "start": 62.752,
+  "end": 62.993
+ },
+ {
+  "word": "who",
+  "start": 63.033,
+  "end": 63.171
+ },
+ {
+  "word": "simply",
+  "start": 63.211,
+  "end": 63.453
+ },
+ {
+  "word": "wanted",
+  "start": 63.493,
+  "end": 63.735
+ },
+ {
+  "word": "to",
+  "start": 63.775,
+  "end": 63.878
+ },
+ {
+  "word": "bring",
+  "start": 63.918,
+  "end": 64.125
+ },
+ {
+  "word": "food",
+  "start": 64.165,
+  "end": 64.338
+ },
+ {
+  "word": "home.",
+  "start": 64.378,
+  "end": 64.585
+ }
+]

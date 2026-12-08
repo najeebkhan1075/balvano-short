@@ -1,0 +1,119 @@
+{
+ "full_duration": 64.584875,
+ "sentence_sum_raw": 67.628333,
+ "scale": 0.9549972938117519,
+ "sentences": [
+  {
+   "sentence": "A train stopped inside a tunnel, and the air itself quietly turned deadly.",
+   "start": 0.0,
+   "end": 3.837,
+   "duration": 3.837,
+   "words": 13
+  },
+  {
+   "sentence": "In March nineteen forty-four, wartime Italy was hungry, short of coal, and short of trains.",
+   "start": 3.837,
+   "end": 8.241,
+   "duration": 4.404,
+   "words": 15
+  },
+  {
+   "sentence": "Freight train eighty seventeen left Naples for Potenza with forty-seven wagons, weighing five hundred and twenty tonnes.",
+   "start": 8.241,
+   "end": 13.549,
+   "duration": 5.308,
+   "words": 17
+  },
+  {
+   "sentence": "About six hundred people rode unpaid among the goods, hoping to trade food for their families.",
+   "start": 13.549,
+   "end": 17.514,
+   "duration": 3.966,
+   "words": 16
+  },
+  {
+   "sentence": "At Battipaglia, two steam engines took over for the steep climb into the mountains.",
+   "start": 17.514,
+   "end": 21.325,
+   "duration": 3.811,
+   "words": 14
+  },
+  {
+   "sentence": "Their poor wartime coal gave weak power, and far too much carbon monoxide, a gas with no smell.",
+   "start": 21.325,
+   "end": 25.781,
+   "duration": 4.456,
+   "words": 18
+  },
+  {
+   "sentence": "After midnight at Balvano, the overloaded train crawled toward the Armi tunnel, nearly two kilometres long.",
+   "start": 25.781,
+   "end": 30.547,
+   "duration": 4.766,
+   "words": 16
+  },
+  {
+   "sentence": "Inside, wet rails made its wheels slip, even with sand, until it stopped underground.",
+   "start": 30.547,
+   "end": 34.564,
+   "duration": 4.017,
+   "words": 14
+  },
+  {
+   "sentence": "Smoke from an earlier train still filled the tunnel, and restarting only made more poison.",
+   "start": 34.564,
+   "end": 38.607,
+   "duration": 4.043,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, the last wagons stayed in fresh air.",
+   "start": 38.607,
+   "end": 40.791,
+   "duration": 2.185,
+   "words": 8
+  },
+  {
+   "sentence": "Unluckily, the rest could not escape the invisible gas.",
+   "start": 40.791,
+   "end": 43.544,
+   "duration": 2.752,
+   "words": 9
+  },
+  {
+   "sentence": "It was like a car idling in a closed garage, except the garage was a mountain.",
+   "start": 43.544,
+   "end": 47.2,
+   "duration": 3.656,
+   "words": 16
+  },
+  {
+   "sentence": "One driver tried to reverse out, but fumes overcame the crews before help could arrive.",
+   "start": 47.2,
+   "end": 50.933,
+   "duration": 3.733,
+   "words": 15
+  },
+  {
+   "sentence": "Officially, five hundred and seventeen people died, Italy's deadliest railway disaster, while about ninety were poisoned.",
+   "start": 50.933,
+   "end": 56.344,
+   "duration": 5.411,
+   "words": 16
+  },
+  {
+   "sentence": "Afterwards, trains were limited to three hundred and fifty tonnes, and a guard checked the tunnel air.",
+   "start": 56.344,
+   "end": 60.361,
+   "duration": 4.017,
+   "words": 17
+  },
+  {
+   "sentence": "Today electric trains pass through, while Balvano remembers people who simply wanted to bring food home.",
+   "start": 60.361,
+   "end": 64.585,
+   "duration": 4.224,
+   "words": 16
+  }
+ ]
+}

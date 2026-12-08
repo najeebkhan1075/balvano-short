@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.585,
+ "flash": [
+  115,
+  119
+ ],
+ "fps": 30,
+ "note": "1 hook tunnel golden, 2 town market, 3 Naples station wagons, 4 boarding sacks, 5 two engines, 6 poor coal, 7 midnight crawl, 8 tunnel slip stop, 9 smoke restart, 10 luckily/unluckily rear fresh air, 11 garage analogy, 12 brakeman rescue dawn, 13 memorial toll, 14 guard signal lighter train, 15 electric callback golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 115
+  },
+  {
+   "id": 2,
+   "a": 115,
+   "b": 247
+  },
+  {
+   "id": 3,
+   "a": 247,
+   "b": 407
+  },
+  {
+   "id": 4,
+   "a": 407,
+   "b": 525
+  },
+  {
+   "id": 5,
+   "a": 525,
+   "b": 640
+  },
+  {
+   "id": 6,
+   "a": 640,
+   "b": 773
+  },
+  {
+   "id": 7,
+   "a": 773,
+   "b": 916
+  },
+  {
+   "id": 8,
+   "a": 916,
+   "b": 1037
+  },
+  {
+   "id": 9,
+   "a": 1037,
+   "b": 1158
+  },
+  {
+   "id": 10,
+   "a": 1158,
+   "b": 1306
+  },
+  {
+   "id": 11,
+   "a": 1306,
+   "b": 1416
+  },
+  {
+   "id": 12,
+   "a": 1416,
+   "b": 1528
+  },
+  {
+   "id": 13,
+   "a": 1528,
+   "b": 1690
+  },
+  {
+   "id": 14,
+   "a": 1690,
+   "b": 1811
+  },
+  {
+   "id": 15,
+   "a": 1811,
+   "b": 1938
+  }
+ ]
+}
